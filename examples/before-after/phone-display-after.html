@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar-SA" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>بعد — عرض هاتف صحيح</title>
+<style>
+  body { font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif; margin: 0; background: #f4f6fb; padding: 24px; line-height: 1.7; }
+  .card { background: #fff; border: 1px solid #E3E9F5; border-radius: 16px; padding: 22px; max-width: 420px; }
+  h2 { margin: 0 0 12px; font-size: 19px; color: #0B1F4A; }
+  p { font-size: 16px; color: #13213F; line-height: 1.8; margin: 0 0 10px; }
+  .ltr-value { direction: ltr; unicode-bidi: isolate; }
+  .note { color: #55678A; font-size: 14px; margin-top: 16px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h2>تواصل معنا</h2>
+    <p>اتصل بنا على <bdi dir="ltr" class="ltr-value">+966 50 123 4567</bdi> أو راسلنا على <bdi dir="ltr" class="ltr-value">support@roeia.com</bdi> وسنرد خلال ساعة.</p>
+    <p>طلبك رقم <bdi dir="ltr" class="ltr-value">ORD-2026-8841</bdi> بقيمة <bdi>1,234.50 ر.س</bdi> في الطريق إليك.</p>
+    <p>مواعيد العمل: من <bdi>9</bdi> صباحاً حتى <bdi>5</bdi> مساءً (بتوقيت الرياض).</p>
+  </div>
+  <p class="note">الإصلاح: كل قيمة لاتينية معزولة بـ bdi مع dir="ltr" وunicode-bidi: isolate — تظهر الأرقام والبريد والرموز في أماكنها الصحيحة تماماً.</p>
+</body>
+</html>

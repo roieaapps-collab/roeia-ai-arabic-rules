@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>قبل — جدول مكسور</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 0; background: #f4f6fb; padding: 24px; }
+  .wrap { background: #fff; border: 1px solid #E3E9F5; border-radius: 16px; padding: 20px; max-width: 560px; }
+  h2 { margin: 0 0 14px; font-size: 19px; color: #0B1F4A; text-align: left; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid #E3E9F5; font-size: 14px; text-align: left; }
+  th { color: #55678A; }
+  .status { color: #0B6B3F; font-weight: 700; }
+  .bar { height: 8px; background: #EEF1F9; border-radius: 999px; overflow: hidden; margin-top: 6px; }
+  .fill { height: 100%; background: #B4003A; }
+  .note { color: #55678A; font-size: 14px; margin-top: 16px; max-width: 460px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <h2>أحدث الطلبات</h2>
+    <table>
+      <tr><th>الطلب</th><th>العميل</th><th>المبلغ</th><th>الحالة</th></tr>
+      <tr><td>ORD-8841</td><td>سارة العتيبي</td><td>1,234.50 ر.س</td><td class="status">تم التوصيل</td></tr>
+      <tr><td>ORD-8842</td><td>محمد الشمري</td><td>89.00 ر.س</td><td class="status">قيد الشحن</td></tr>
+      <tr><td>ORD-8843</td><td>نورة القحطاني</td><td>12,500.00 ر.س</td><td class="status">قيد التجهيز</td></tr>
+    </table>
+    <p style="font-size:14px;color:#0B1F4A;margin:16px 0 0">اكتمال هدف الشهر</p>
+    <div class="bar"><div class="fill" style="width:72%"></div></div>
+  </div>
+  <p class="note">المشاكل: الجدول يبدأ من اليسار، الأرقام لا تصطف (لا tabular-nums)، وشريط التقدم يمتلئ من اليسار عكس اتجاه القراءة العربية.</p>
+</body>
+</html>

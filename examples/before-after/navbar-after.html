@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar-SA" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>بعد — شريط تنقل صحيح</title>
+<style>
+  body { font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif; margin: 0; background: #f4f6fb; line-height: 1.7; }
+  .navbar { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; background: #0B1F4A; color: #fff; padding: 12px 20px; }
+  .logo { font-weight: 700; font-size: 20px; margin-inline-end: 24px; }
+  .links { display: flex; gap: 18px; }
+  .links a { color: #DCE5F7; text-decoration: none; font-size: 15px; }
+  .actions { margin-inline-start: auto; display: flex; gap: 10px; align-items: center; }
+  .cart { position: relative; font-size: 20px; }
+  .badge { position: absolute; top: -8px; inset-inline-end: -10px; background: #B4003A; color: #fff; font-size: 11px; border-radius: 999px; padding: 1px 6px; }
+  .btn { background: #B4003A; color: #fff; border: 0; border-radius: 999px; padding: 8px 16px; font-size: 14px; font-family: inherit; }
+  .note { padding: 16px 20px; color: #55678A; font-size: 14px; }
+</style>
+</head>
+<body>
+  <nav class="navbar" aria-label="التنقل الرئيسي">
+    <span class="logo">متجر رؤية</span>
+    <div class="links">
+      <a href="#">الرئيسية</a>
+      <a href="#">المنتجات</a>
+      <a href="#">العروض</a>
+      <a href="#">تواصل معنا</a>
+    </div>
+    <div class="actions">
+      <span class="cart" aria-label="سلة التسوق، 3 منتجات">🛒<span class="badge">3</span></span>
+      <button class="btn">تسجيل الدخول</button>
+    </div>
+  </nav>
+  <p class="note">الإصلاح: dir="rtl" وlang="ar-SA"، الشعار عند بداية القراءة (يميناً)، خصائص منطقية فقط، وبدون letter-spacing على العربية.</p>
+</body>
+</html>

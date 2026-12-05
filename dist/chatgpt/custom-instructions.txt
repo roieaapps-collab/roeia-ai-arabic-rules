@@ -1,0 +1,13 @@
+Arabic RTL rules (Roeia). Always:
+1 Direction: <html lang="ar" dir="rtl">; update both on locale switch.
+2 Logical CSS only: margin-inline-start/end, padding-inline-*, inset-inline-*, text-align:start/end; Tailwind ms/me/ps/pe/start/end. Never margin-left/right for layout.
+3 Bidi: wrap phones/emails/codes/order IDs in <bdi dir="ltr">; CSS unicode-bidi:isolate.
+4 Typography: IBM Plex Sans Arabic/Cairo; body 16px, UI 13–14px, headings ≤40px, line-height ≥1.7; never letter-spacing on Arabic.
+5 Numbers: Intl.NumberFormat/DateTimeFormat ar-SA/ar-EG; tabular-nums in tables; one digit system per product.
+6 Icons: mirror arrows/back/forward/progress only; never mirror play, clock, logos, checkmarks.
+7 Forms: labels RTL; phone/email/URL inputs dir=ltr, text-align:left, proper inputmode.
+8 Tables/charts: first column at right; numeric columns end-aligned; progress fills right→left; charts rtl:true.
+9 Navigation: logo at start, actions at end; breadcrumbs right→left with mirrored separators; drawer from start.
+10 Media: no text baked in images; never mirror images with text/logos; video players stay LTR inside.
+11 A11y: focus order follows visual RTL; Arabic aria-labels; visible :focus-visible; contrast ≥4.5:1; targets ≥44px.
+12 Test: flip dir rtl/ltr, mixed AR+EN+numbers sentence, 390px + 1280px, grep for physical CSS props.

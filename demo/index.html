@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar-SA" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>قواعد الذكاء الاصطناعي العربي — Roeia AI Arabic Rules</title>
+<meta name="description" content="قواعد جاهزة للنسخ من شركة رؤية تجعل أدوات الذكاء الاصطناعي (Cursor وClaude وCopilot وChatGPT) تكتب كوداً عربياً باتجاه صحيح من أول مرة.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="قواعد الذكاء الاصطناعي العربي — الصفحة الرئيسية">
+      <img src="logo.svg" alt="شعار شركة رؤية" class="brand-logo" width="120" height="53">
+      <span class="brand-text">
+        <strong>قواعد الذكاء الاصطناعي العربي</strong>
+        <small dir="ltr">Roeia AI Arabic Rules</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="أقسام الصفحة">
+      <a href="#rules">القواعد</a>
+      <a href="#packs">ملفات الأدوات</a>
+      <a href="#compare">قبل / بعد</a>
+      <a href="#checklist">قائمة المراجعة</a>
+      <a href="#install">الاستخدام</a>
+    </nav>
+    <a class="btn btn-github" href="https://github.com/roieaapps-collab/roeia-ai-arabic-rules" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      <span>GitHub</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">أداة مفتوحة المصدر من شركة رؤية</p>
+        <h1>علّم الذكاء الاصطناعي يكتب عربياً صحيح الاتجاه، من أول مرة</h1>
+        <p class="hero-sub">قواعد جاهزة تنسخها لأداة الذكاء الاصطناعي فتمنع أخطاء العربية المشهورة: اتجاه النص المعكوس، وأرقام الهاتف المتلخبطة، والخطوط المتكسرة — تعمل مع Cursor وClaude وCopilot وChatGPT.</p>
+        <ul class="tool-pills" aria-label="الأدوات المدعومة">
+          <li dir="ltr">Cursor</li>
+          <li dir="ltr">Claude Code</li>
+          <li dir="ltr">Copilot</li>
+          <li dir="ltr">Windsurf</li>
+          <li dir="ltr">ChatGPT</li>
+          <li dir="ltr">VS Code</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#packs">انسخ ملف أداتك</a>
+          <a class="btn btn-ghost" href="#compare">شاهد الفرق قبل / بعد</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal" aria-label="مثال سريع على إصلاح عرض رقم الهاتف">
+        <p class="hero-card-title">المشكلة في سطر واحد</p>
+        <p class="hero-card-sub">بدون عزل Bidi، رقم الهاتف يظهر مشوّهاً داخل الجملة العربية:</p>
+        <div class="hero-demo-bad">
+          <p class="hero-demo-label">بدون القواعد — مكسور</p>
+          <p class="hero-demo-text">اتصل بنا على +966 50 123 4567 الآن</p>
+        </div>
+        <p class="hero-demo-arrow" aria-hidden="true">↓</p>
+        <div class="hero-demo-good">
+          <p class="hero-demo-label">مع القواعد — صحيح</p>
+          <p class="hero-demo-text">اتصل بنا على <bdi dir="ltr" class="ltr-value">+966 50 123 4567</bdi> الآن</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Rules browser ===== -->
+  <section class="section" id="rules">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>تصفح القواعد</h2>
+        <p>اثنا عشر موضوعاً تغطي كل ما يتعطل عادة في الواجهات العربية. اختر موضوعاً لعرض قواعده فقط، وكل قاعدة معها مثال كود يوضحها.</p>
+      </div>
+      <div class="pill-tabs" role="tablist" aria-label="مواضيع القواعد" id="topic-tabs"></div>
+      <p class="rules-count" id="rules-count" aria-live="polite"></p>
+      <div class="rules-grid" id="rules-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===== Tool packs ===== -->
+  <section class="section section-dark" id="packs">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>ملفات جاهزة لكل أداة — انسخ والصق</h2>
+        <p>كل ملف مصنوع من قائمة قواعد واحدة، حتى لا تختلف النسخ بين الأدوات. اختر أداتك، انسخ الملف، وضعه في المكان المذكور داخل مشروعك.</p>
+      </div>
+      <div class="pack-card reveal">
+        <div class="pill-tabs pill-tabs-dark" role="tablist" aria-label="أداة الذكاء الاصطناعي" id="pack-tabs">
+          <button type="button" role="tab" class="pill-tab is-active" data-pack="cursor" aria-selected="true" dir="ltr">Cursor</button>
+          <button type="button" role="tab" class="pill-tab" data-pack="claude" aria-selected="false" dir="ltr">Claude Code</button>
+          <button type="button" role="tab" class="pill-tab" data-pack="copilot" aria-selected="false" dir="ltr">Copilot</button>
+          <button type="button" role="tab" class="pill-tab" data-pack="agents" aria-selected="false" dir="ltr">AGENTS.md</button>
+          <button type="button" role="tab" class="pill-tab" data-pack="chatgpt" aria-selected="false" dir="ltr">ChatGPT</button>
+        </div>
+        <div class="pack-meta">
+          <span class="pack-file" id="pack-file" dir="ltr">.cursor/rules/arabic-rtl.mdc</span>
+          <button type="button" class="copy-btn" id="pack-copy">نسخ الملف</button>
+        </div>
+        <div class="pack-pre"><pre dir="ltr"><code id="pack-text"></code></pre></div>
+        <p class="pack-hint" id="pack-hint">ضع هذا النص في ملف <span dir="ltr">.cursor/rules/arabic-rtl.mdc</span> داخل مشروعك، وستطبّق Cursor القواعد تلقائياً على ملفات الواجهة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Before / after ===== -->
+  <section class="section" id="compare">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>قبل / بعد — الفرق بعينك</h2>
+        <p>خمسة أمثلة حقيقية لنتائج ذكاء اصطناعي فيها أخطاء اتجاه، ونفسها بعد تطبيق القواعد. بدّل بين النسختين وقارن بنفسك.</p>
+      </div>
+      <div class="tool-card reveal">
+        <div class="ba-controls">
+          <div class="pill-tabs" role="tablist" aria-label="اختر المثال" id="example-tabs" style="margin-bottom:0"></div>
+          <div class="ba-toggle" role="group" aria-label="التبديل بين قبل وبعد">
+            <button type="button" id="ba-before-btn" class="is-active-before" aria-pressed="true">قبل</button>
+            <button type="button" id="ba-after-btn" aria-pressed="false">بعد</button>
+          </div>
+        </div>
+        <div class="ba-frame-wrap">
+          <iframe class="ba-frame" id="ba-frame" title="معاينة المثال" sandbox="allow-same-origin"></iframe>
+        </div>
+        <p class="ba-status is-before" id="ba-status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Checklist ===== -->
+  <section class="section section-alt" id="checklist">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>قائمة فحص الاتجاه قبل الإطلاق</h2>
+        <p>راجع واجهتك بنداً بنداً قبل الإطلاق. ضع علامة على كل بند تأكدت منه بنفسك في المتصفح، وتابع تقدمك.</p>
+      </div>
+      <div class="tool-card reveal">
+        <div class="checklist-progress">
+          <div class="progress-bar" role="progressbar" aria-label="تقدم المراجعة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <span class="progress-text" id="progress-text">0 من 0</span>
+        </div>
+        <div class="checklist-groups" id="checklist-groups"></div>
+        <div class="checklist-actions">
+          <button type="button" class="btn btn-light" id="checklist-reset">تصفير القائمة</button>
+          <a class="btn btn-light" href="https://github.com/roieaapps-collab/roeia-ai-arabic-rules/blob/main/checklist.md" target="_blank" rel="noopener">القائمة كملف Markdown</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Install / use ===== -->
+  <section class="section" id="install">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>طريقة الاستخدام</h2>
+        <p>ثلاث خطوات، وتكتب أداة الذكاء الاصطناعي عندك عربياً باتجاه صحيح.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <span class="step-num" aria-hidden="true">1</span>
+          <h3>انسخ ملف أداتك</h3>
+          <p>من قسم <a href="#packs">ملفات الأدوات</a> اختر Cursor أو Claude أو Copilot أو AGENTS.md أو ChatGPT واضغط «نسخ الملف».</p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-num" aria-hidden="true">2</span>
+          <h3>ضعها في مشروعك</h3>
+          <p>Cursor: <code dir="ltr">.cursor/rules/arabic-rtl.mdc</code> — Claude: داخل <code dir="ltr">CLAUDE.md</code> — Copilot: <code dir="ltr">.github/muse-instructions.md</code> — ChatGPT: في التعليمات المخصصة.</p>
+        </div>
+        <div class="step-card reveal">
+          <span class="step-num" aria-hidden="true">3</span>
+          <h3>راجع قبل الإطلاق</h3>
+          <p>اطلب من الأداة بناء واجهتك، ثم مرّر النتيجة على <a href="#checklist">قائمة المراجعة</a> وقارنها بأمثلة «قبل / بعد».</p>
+        </div>
+      </div>
+      <div class="open-source-strip reveal">
+        <img src="logo-navy.svg" alt="شعار شركة رؤية" class="strip-logo" width="110" height="49">
+        <p>أداة مفتوحة المصدر برخصة <span dir="ltr">MIT</span> — استخدمها بحرية في مشاريعك التجارية والشخصية، وساهم في تطويرها على <a href="https://github.com/roieaapps-collab/roeia-ai-arabic-rules" target="_blank" rel="noopener">GitHub</a>. كل الملفات مصنوعة من قائمة قواعد واحدة هي <span dir="ltr">rules/arabic-rtl.md</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2>أسئلة شائعة</h2>
+        <p>أكثر الأسئلة التي تصلنا عن هذه القواعد.</p>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>هل تعمل القواعد مع Tailwind CSS؟</summary>
+          <p>نعم. القسم الثاني من القواعد يربط كل خاصية فيزيائية بمكافئها في Tailwind: استخدم <span dir="ltr">ms- / me- / ps- / pe- / start- / end- / text-start</span> بدل <span dir="ltr">ml- / mr- / pl- / pr- / left- / right-</span> وستنعكس الواجهة تلقائياً مع الاتجاه.</p>
+        </details>
+        <details class="faq-item">
+          <summary>لماذا يظهر رقم الهاتف مشوّهاً في صفحتي العربية؟</summary>
+          <p>لأن خوارزمية Bidi تعيد ترتيب الرموز مثل <span dir="ltr">+</span> والأقواس عند حدود النص العربي. الحل عزل الرقم بـ <span dir="ltr">&lt;bdi dir="ltr"&gt;</span> مع <span dir="ltr">unicode-bidi: isolate</span> — وهو البند الأول في قسم عزل الاتجاه الثنائي.</p>
+        </details>
+        <details class="faq-item">
+          <summary>هل أستخدم الأرقام العربية المشرقية (٠١٢٣) أم الغربية (0123)؟</summary>
+          <p>اختر نظاماً واحداً لكل منتج والتزم به في كل الشاشات. الغربية شائعة في السعودية والواجهات التقنية، والمشرقية في مصر والنصوص الرسمية. القواعد تشرح ضبط ذلك عبر <span dir="ltr">Intl</span> بخيار <span dir="ltr">numberingSystem</span>.</p>
+        </details>
+        <details class="faq-item">
+          <summary>هل تُعكس كل الأيقونات في RTL؟</summary>
+          <p>لا. تُعكس الأيقونات الاتجاهية فقط (الأسهم، الرجوع، التقدم). زر التشغيل والساعة والشعارات وعلامات الصح تبقى كما هي — القسم السادس فيه القائمتان كاملتين.</p>
+        </details>
+        <details class="faq-item">
+          <summary>كيف أحدّث القواعد عندما تصدر نسخة جديدة؟</summary>
+          <p>كل الملفات مصنوعة من قائمة واحدة <span dir="ltr">rules/arabic-rtl.md</span>. عند صدور تحديث، انسخ الملف الجديد من هذه الصفحة أو شغّل <span dir="ltr">node build.mjs</span> في المشروع — ولا تعدّل الملفات المصنوعة يدوياً حتى لا تضيع تعديلاتك عند التحديث التالي.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="logo.svg" alt="شعار شركة رؤية" class="footer-logo" width="120" height="53">
+    <p class="footer-credit">من <a href="https://roeia.com" target="_blank" rel="noopener">شركة رؤية</a> — نصمم ونبرمج التطبيقات والمتاجر والمواقع.</p>
+    <div class="footer-links">
+      <a href="https://github.com/roieaapps-collab/roeia-ai-arabic-rules" target="_blank" rel="noopener">المشروع على GitHub</a>
+      <a href="https://roeia.com" target="_blank" rel="noopener">roeia.com</a>
+      <span>رخصة MIT</span>
+    </div>
+  </div>
+</footer>
+
+<script src="rules-data.js"></script>
+<script src="packs-data.js"></script>
+<script src="examples-data.js"></script>
+<script src="checklist-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

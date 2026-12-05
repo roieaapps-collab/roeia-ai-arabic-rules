@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar-SA" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>بعد — نموذج صحيح</title>
+<style>
+  body { font-family: "IBM Plex Sans Arabic", Tahoma, sans-serif; margin: 0; background: #f4f6fb; padding: 24px; line-height: 1.7; }
+  form { background: #fff; border: 1px solid #E3E9F5; border-radius: 16px; padding: 22px; max-width: 380px; }
+  h2 { margin: 0 0 16px; font-size: 20px; color: #0B1F4A; text-align: start; }
+  label { display: block; font-size: 14px; font-weight: 700; color: #0B1F4A; margin-bottom: 6px; text-align: start; }
+  input { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1.5px solid #E3E9F5; border-radius: 10px; font-size: 15px; margin-bottom: 14px; font-family: inherit; }
+  input[dir="ltr"] { text-align: left; unicode-bidi: isolate; }
+  .phone-wrap { position: relative; }
+  .phone-icon { position: absolute; inset-inline-end: 12px; top: 12px; }
+  .phone-wrap input { padding-inline-end: 38px; }
+  .hint { font-size: 13px; color: #55678A; margin: -8px 0 14px; }
+  button { background: #B4003A; color: #fff; border: 0; border-radius: 999px; padding: 11px 22px; font-size: 15px; font-family: inherit; }
+  .note { color: #55678A; font-size: 14px; margin-top: 16px; max-width: 420px; }
+</style>
+</head>
+<body>
+  <form>
+    <h2>إنشاء حساب</h2>
+    <label for="name">الاسم الكامل</label>
+    <input id="name" type="text" autocomplete="name" placeholder="مثال: سارة العتيبي">
+    <label for="phone">رقم الجوال</label>
+    <div class="phone-wrap">
+      <span class="phone-icon" aria-hidden="true">📞</span>
+      <input id="phone" type="tel" dir="ltr" inputmode="tel" autocomplete="tel" placeholder="05xxxxxxxx" aria-describedby="phone-hint">
+    </div>
+    <p class="hint" id="phone-hint">سنرسل رمز التحقق إلى هذا الرقم.</p>
+    <label for="email">البريد الإلكتروني</label>
+    <input id="email" type="email" dir="ltr" autocomplete="email" placeholder="name@example.com">
+    <button type="submit">إنشاء الحساب</button>
+  </form>
+  <p class="note">الإصلاح: التسميات بمحاذاة start، حقول الهاتف والبريد dir="ltr" مع inputmode وautocomplete، والأيقونة عند inset-inline-end.</p>
+</body>
+</html>
